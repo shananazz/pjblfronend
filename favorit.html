@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorit Saya</title>
+    <link rel="stylesheet" href="shahnaz.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="foto/logo.png"></div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile Group</a></li>
+            <li><a href="promo.html">Promo</a></li>
+            <li><a href="wisata.html">Wisata</a></li>
+            <li><a href="favorit.html" class="active">Favorit</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Tempat Favorit Anda</h2>
+
+    <div id="fav-container" class="card-container"></div>
+</section>
+
+<script>
+    const favContainer = document.getElementById("fav-container");
+    const favorites = JSON.parse(localStorage.getItem("favoritWisata")) || [];
+
+    function tampilFavorit() {
+        favContainer.innerHTML = "";
+
+        if (favorites.length === 0) {
+            favContainer.innerHTML = "<p style='font-size:18px;'>Belum ada tempat wisata favorit.</p>";
+            return;
+        }
+
+        favorites.forEach(item => {
+            const card = document.createElement("div");
+            card.classList.add("card");
+
+            card.innerHTML = `
+                <img src="${item.img}" alt="${item.nama}">
+                <h3>${item.nama}</h3>
+                <div class="btn-group">
+                    <button onclick="window.location.href='${item.link}'">Detail</button>
+                    <button class="remove" onclick="hapusFavorit('${item.nama}')">❌ Hapus</button>
+                </div>
+            `;
+
+            favContainer.appendChild(card);
+        });
+    }
+
+    function hapusFavorit(nama) {
+        const baru = favorites.filter(item => item.nama !== nama);
+        localStorage.setItem("favoritWisata", JSON.stringify(baru));
+        location.reload();
+    }
+
+    tampilFavorit();
+</script>
+
+</body>
+</html>

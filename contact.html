@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - JTP</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="foto/logo.png"></div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile Group</a></li>
+            <li><a href="promo.html">Promo</a></li>
+            <li><a href="wisata.html">Wisata</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact-section">
+    <h2>Hubungi Kami</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h3>Informasi Kontak</h3>
+            <p>📍 Alamat: Batu, Jawa Timur</p>
+            <p>📞 Telepon: 0812-3456-7890</p>
+            <p>📧 Email: info@jatimpark.com</p>
+        </div>
+
+        <form class="contact-form" onsubmit="return kirimForm(event)">
+            <label>Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Masukkan email Anda">
+
+            <label>Pesan</label>
+            <textarea id="pesan" rows="5" placeholder="Tulis pesan..."></textarea>
+
+            <button type="submit" class="btn-kirim">Kirim Pesan</button>
+        </form>
+
+    </div>
+</section>
+
+<div id="popup" class="popup">
+    <div class="popup-box">
+        <p>Pesan berhasil dikirim! 🎉</p>
+        <button onclick="tutupPopup()">OK</button>
+    </div>
+</div>
+
+<script src="contact.js"></script>
+
+</body>
+</html>

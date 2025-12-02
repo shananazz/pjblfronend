@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harga Tiket - JTP</title>
+    <link rel="stylesheet" href="tiket.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="foto/logo.png"></div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile Group</a></li>
+            <li><a href="promo.html">Promo</a></li>
+            <li><a href="wisata.html">Wisata</a></li>
+            <li><a href="harga.html" class="active">Harga Tiket</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Harga Tiket Wisata</h2>
+
+    <div class="ticket-card">
+        <h3>Jatim Park 1</h3>
+        <p>Weekday: Rp 120.000</p>
+        <p>Weekend: Rp 150.000</p>
+        <button class="btn-detail" onclick="showDetail('jp1')">Detail</button>
+        <div class="ticket-card">
+</div>
+
+    </div>
+
+    <div class="ticket-card">
+        <h3>Jatim Park 2</h3>
+        <p>Weekday: Rp 140.000</p>
+        <p>Weekend: Rp 170.000</p>
+        <button class="btn-detail" onclick="showDetail('jp2')">Detail</button>
+    </div>
+
+    <div class="ticket-card">
+        <h3>Jatim Park 3</h3>
+        <p>Weekday: Rp 100.000</p>
+        <p>Weekend: Rp 130.000</p>
+        <button class="btn-detail" onclick="showDetail('jp3')">Detail</button>
+    </div>
+
+    <div class="ticket-card">
+        <h3>Flora Wisata San Terra</h3>
+        <p>Weekday: Rp 30.000</p>
+        <p>Weekend: Rp 35.000</p>
+        <button class="btn-detail" onclick="showDetail('flora')">Detail</button>
+    </div>
+
+    <div class="ticket-card">
+        <h3>The Onsen Resort</h3>
+        <p>Weekday: Rp 50.000</p>
+        <p>Weekend: Rp 70.000</p>
+        <button class="btn-detail" onclick="showDetail('onsen')">Detail</button>
+    </div>
+
+    <div class="ticket-card">
+        <h3>Lumbung Stroberi</h3>
+        <p>Tiket Masuk: Rp 15.000</p>
+        <button class="btn-detail" onclick="showDetail('stroberi')">Detail</button>
+    </div>
+</section>
+
+<!-- POPUP DETAIL -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">✖</span>
+        <h2 id="popup-title"></h2>
+        <p id="popup-text"></p>
+    </div>
+</div>
+
+<script src="harga.js"></script>
+</body>
+</html>

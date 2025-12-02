@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - JTP</title>
+    <link rel="stylesheet" href="kontak.css">
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="foto/logo.png"></div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="profile.html">Profile Group</a></li>
+            <li><a href="promo.html">Promo</a></li>
+            <li><a href="wisata.html">Wisata</a></li>
+            <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="content">
+    <h2>Kontak Kami</h2>
+
+    <form id="contact-form">
+        <label>Nama:</label>
+        <input type="text" id="name" required>
+        <label>Email:</label>
+        <input type="email" id="email" required>
+        <label>Pesan:</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">✖</span>
+        <p id="success-msg">Pesan berhasil dikirim!</p>
+    </div>
+</div>
+
+<script src="kontak.js"></script>
+</body>
+</html>

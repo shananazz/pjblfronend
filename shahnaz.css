@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background: #7B4B3A;
+    color: #F5F5DC;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #F5F5DC;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.search input {
+    padding: 6px 10px;
+    border-radius: 13px;
+    border: none;
+}
+
+.hero {
+  width: 100%;
+  height: 400px;
+  background-image: url("images/tugu-malang.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(123, 75, 58, 0.5);
+}
+
+.text-hero {
+    text-align: center;
+    color: #F5F5DC;
+    z-index: 1;
+}
+
+.text-hero h1 {
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.text-hero p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.content {
+    text-align: center;
+    padding: 40px;
+    background: #C69C6D;
+    color: #3B2F2F;
+}
+
+.content h2 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 50px;
+    background: #7B4B3A;
+    color: #F5F5DC;
+}
+
+footer .col {
+    width: 23%;
+}
+
+footer .col ul {
+    list-style: none;
+}
+
+footer .col ul li {
+    margin: 5px 0;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 15px;
+  display: block;
+  margin: 20px auto;
+}
+
+button.fav {
+    background-color: #6b462d;
+    color: #F5F5DC;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button.fav:hover {
+    background-color: #7B4B3A;
+}
+
+button.remove {
+    background-color: #8B0000;
+    color: #F5F5DC;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button.remove:hover {
+    background-color: #5C0000;
+}
+
+.btn-group button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-group button:first-child {
+    background-color: #A9746E;
+    color: #F5F5DC;
+}
+
+.btn-group button:first-child:hover {
+    background-color: #7B4B3A;
+}
+
+.card img {
+    width: 50%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
